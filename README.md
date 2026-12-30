@@ -37,3 +37,4 @@ By Shruti Kawale
 - Wrote a Terraform configuration for an EC2 instance.
 - Ran terraform init and apply to create it.
 - Verified the server, then removed it with terraform destroy.
+- ![Terraform result](project3.png)
