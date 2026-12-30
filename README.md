@@ -12,6 +12,7 @@ By Shruti Kawale
 - Created a simple Python web app.
 - Wrote a Dockerfile to containerise it.
 - Set up GitHub Actions to build the image, run the container and check that it responds.
+- ![Successful pipeline runs](project1.png)
 
 ## Project 2: AWS Cloud Deployment
 
