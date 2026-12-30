@@ -27,13 +27,13 @@ By Shruti Kawale
 
 ![App running on EC2](project2.png)
 
-## Project 3: Infrastructure as Code (In Progress)
+## Project 3: Infrastructure as Code
 
 *Purpose:* Create an AWS server using code instead of manual clicks.
 
 *Tools:* Terraform, AWS
 
-*Planned steps:*
-- Write the Terraform configuration.
-- Run init, plan and apply.
-- Verify the server, then destroy it.
+*What I did:*
+- Wrote a Terraform configuration for an EC2 instance.
+- Ran terraform init and apply to create it.
+- Verified the server, then removed it with terraform destroy.
